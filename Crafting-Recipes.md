@@ -13,6 +13,10 @@
 ## Mysterious Goop
 ![](https://github.com/user-attachments/assets/4688c9e6-1020-4d6b-a33c-538fd1f4b52f)
 
+# 💧 Fluids
+## Still Water Bucket
+![](https://github.com/user-attachments/assets/e2405b65-e754-4418-a57e-eb0bdfdd5c0c)
+
 # 🍪 Influencer Products
 
 ## Feastables
