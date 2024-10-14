@@ -1,1 +1,1 @@
-Welcome to the alloyspawn wiki!
+Wiki has been moved to [our website](https://ghluka.github.io/alloyspawn/wiki).
